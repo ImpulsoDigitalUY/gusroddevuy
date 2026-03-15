@@ -1,0 +1,47 @@
+:root {
+  /* Backgrounds */
+  --bg-primary: #05070f;
+  --bg-secondary: #090e1b;
+  --bg-card: #0d1526;
+  --bg-card-hover: #111d35;
+
+  /* Borders */
+  --border-color: rgba(56, 189, 248, 0.1);
+  --border-hover: rgba(56, 189, 248, 0.35);
+
+  /* Accent */
+  --accent: #38bdf8;
+  --accent-dark: #0ea5e9;
+  --accent-glow: rgba(56, 189, 248, 0.18);
+  --accent-hover: #7dd3fc;
+  --accent-2: #818cf8;
+
+  /* Text */
+  --text-primary: #f0f6fc;
+  --text-secondary: #94a3b8;
+  --text-muted: #4b607a;
+
+  /* Gradients */
+  --gradient-accent: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+  --gradient-card: linear-gradient(145deg, #0d1526 0%, #0f1e38 100%);
+  --gradient-hero: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(56,189,248,0.15) 0%, transparent 60%);
+
+  /* Spacing */
+  --container-max: 1200px;
+  --section-padding: 110px 0;
+
+  /* Border radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Shadows */
+  --shadow-card: 0 4px 32px rgba(0, 0, 0, 0.5);
+  --shadow-card-hover: 0 8px 48px rgba(0, 0, 0, 0.6);
+  --shadow-accent: 0 0 40px rgba(56, 189, 248, 0.2);
+}

@@ -1,0 +1,333 @@
+{
+  "partners": [
+{
+      "id": 7,
+      "name": "Alma",
+      "category": "artesanias",
+      "image": "https://impulsodigitaluy.com/assets/alma1.png",
+      "description": "Desarrollamos una página web para Alma, emprendimiento de jabones y velas artesanales. El sitio incluye catálogo sin integración de pago, información del negocio y un panel de administración para cargar, editar y eliminar productos. Al hacer click en un producto, el usuario es redirigido a WhatsApp para continuar la compra de forma directa.",
+      "services": [
+        "Desarrollo Web",
+        "Catálogo de Productos",
+        "Panel de Administración",
+        "Gestión de Productos",
+        "Integración WhatsApp",
+        "Diseño Responsive"
+      ],
+      "gallery": [
+        "https://impulsodigitaluy.com/assets/alma1.png",
+        "https://impulsodigitaluy.com/assets/alma2.png",
+        "https://impulsodigitaluy.com/assets/alma3.png",
+        "https://impulsodigitaluy.com/assets/alma4.png"
+      ],
+      "results": {
+        "catalog_ready": "Catálogo online completo sin pasarela de pago",
+        "admin_panel": "Panel para crear, editar y eliminar productos",
+        "whatsapp_sales": "Derivación directa a WhatsApp desde cada producto",
+        "business_info": "Sección informativa clara para la marca y sus productos"
+      },
+      "client_name": "Alma",
+      "client_role": "Emprendimiento de jabones y velas artesanales",
+      "links": [
+        {
+          "url": "https://alma-arte.netlify.app/",
+          "type": "website",
+          "label": "Ver Página Web"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "El Club",
+      "category": "retail",
+      "image": "https://impulsodigitaluy.com/assets/elclub.png",
+      "description": "Tienda online tipo catálogo para camisetas de fútbol, sin integración de pago. Incluye búsqueda y filtros por categoría, sección para pedidos personalizados y un panel de administración para gestionar productos (crear, editar y eliminar).",
+      "services": [
+        "Desarrollo Web",
+        "Catálogo de Productos",
+        "Panel de Administración",
+        "Gestión de Productos",
+        "Diseño Responsive"
+      ],
+      "gallery": [
+        "https://impulsodigitaluy.com/assets/elclub.png",
+        "https://impulsodigitaluy.com/assets/elclub2.png",
+        "https://impulsodigitaluy.com/assets/elclub3.png",
+        "https://impulsodigitaluy.com/assets/elclub4.png"
+      ],
+      "results": {
+        "product_catalog": "Catálogo digital completo con filtros y búsqueda",
+        "admin_management": "Panel para cargar, editar y eliminar productos",
+        "custom_requests": "Flujo para pedidos personalizados de camisetas",
+        "mobile_ready": "Experiencia responsive para celular y escritorio"
+      },
+      "client_name": "El Club",
+      "client_role": "Tienda de camisetas de fútbol",
+      "links": [
+        {
+          "url": "https://elclubuy.com/",
+          "type": "website",
+          "label": "Ver Tienda"
+        }
+      ]
+    },
+
+    {
+      "id": 1,
+      "name": "Ka Ceramikas",
+      "category": "cursos",
+      "image": "https://impulsodigitaluy.com/assets/ka1.png",
+      "description": "Plataforma completa de gestión de cursos de cerámica con sistema de agenda dinámica y calendario interactivo. Incluye sistema de autenticación para alumnas, panel administrativo avanzado, gestión de productos para venta de piezas de cerámica, y control integral de horas disponibles y agendamientos. Base de datos robusta que permite a Caro administrar sus clientes, ver las horas utilizadas, agregar o restar horas manualmente, mover agendas y subir nuevas imágenes del taller.",
+      "services": ["Desarrollo Web Full-Stack", "Sistema de Autenticación", "Calendario Dinámico", "Base de Datos SQL", "Panel de Administración", "Sistema de Reservas", "Gestión de Productos", "Carrito de Compras", "Carga de Imágenes"],
+      "gallery": [
+        "https://impulsodigitaluy.com/assets/ka1.png",
+        "https://impulsodigitaluy.com/assets/ka2.png",
+        "https://impulsodigitaluy.com/assets/ka3.png",
+        "https://impulsodigitaluy.com/assets/ka4.png",
+        "https://impulsodigitaluy.com/assets/ka5.png",
+        "https://impulsodigitaluy.com/assets/ka6.png",
+        "https://impulsodigitaluy.com/assets/ka7.png",
+        "https://impulsodigitaluy.com/assets/ka8.png",
+        "https://impulsodigitaluy.com/assets/ka9.png"
+      ],
+      "results": {
+        "user_authentication": "Sistema de login y registro funcional para alumnas",
+        "dynamic_calendar": "Calendario interactivo para que las alumnas se agenden",
+        "student_panel": "Panel de usuario donde ven sus agendas y horas disponibles",
+        "admin_panel": "Panel de administración completo para Caro",
+        "schedule_management": "Control total de agendamientos, cambios y eliminaciones",
+        "product_sales": "Sistema de productos para vender piezas de cerámica",
+        "database": "Base de datos robusta y escalable",
+        "hours_control": "Sistema de control de horas: agregar, restar, visualizar"
+      },
+      "testimonial": "Impulso Digital creó un sistema completo para mi negocio de cerámica. La agenda dinámica, el calendario interactivo y el panel administrativo me permiten gestionar todas mis clases de forma profesional. Las alumnas pueden agendar sus clases fácilmente y ver sus horas disponibles. El sistema de productos me ayuda a vender mis piezas. Exactamente lo que necesitaba para hacer crecer mi negocio.",
+      "client_name": "Caro",
+      "client_role": "Propietaria - Ka Ceramikas",
+      "links": [
+        {
+          "url": "https://kaceramikas.com/",
+          "type": "website",
+          "label": "Ver Plataforma"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": 6,
+      "name": "Apolo Shop",
+      "category": "ecommerce",
+      "image": "https://impulsodigitaluy.com/assets/a1.png",
+      "description": "Apolo Shop es una plataforma disenada especificamente para el Ecommerce. Incluye una lista de productos, un carrito de compras y un sistema de pago integrado en la misma pagina. Los clientes eligen productos, ingresan sus datos de envio y pago. El pago es seguro mediante la API de Mercado Pago, y Apolo Shop solo se encarga del despacho del producto.",
+      "services": [
+        "Desarrollo Web",
+        "Ecommerce",
+        "Catalogo de Productos",
+        "Carrito de Compras",
+        "Checkout Integrado",
+        "Integracion Mercado Pago",
+        "Formulario de Envio",
+        "Diseño UI/UX"
+      ],
+      "gallery": [
+        "https://impulsodigitaluy.com/assets/a1.png",
+        "https://impulsodigitaluy.com/assets/a2.png"
+      ],
+      "links": [
+        {
+          "url": "https://apoloshopuy.com/",
+          "type": "website",
+          "label": "Ver Tienda"
+        }
+      ]
+    },
+    {
+      "id": 0,
+      "name": "Cartas Contra Uruguay",
+      "category": "entretenimiento",
+      "image": "https://impulsodigitaluy.com/assets/cartascontrauruguay.png",
+      "description": "Juego online gratuito que se juega en el navegador, basado en el famoso 'Cartas Contra la Humanidad'. Un juego de cartas por turnos con humor uruguayo, desarrollado en su totalidad por el fundador de Impulso Digital. Incluye salas multijugador, chat en tiempo real y cientos de cartas con contenido local.",
+      "services": ["Desarrollo Web Full-Stack", "Sistema Multijugador", "WebSockets", "Chat en Tiempo Real", "Diseño UI/UX", "Gestión de Salas", "Base de Datos", "Hosting"],
+      "gallery": [
+        "https://impulsodigitaluy.com/assets/cartascontrauruguay.png",
+        "https://impulsodigitaluy.com/assets/cartascontrauruguay2.png"
+      ],
+      "results": {
+        "multiplayer": "Sistema multijugador funcional con salas privadas",
+        "real_time_chat": "Chat en tiempo real durante las partidas",
+        "uruguayan_content": "Más de 500 cartas con humor uruguayo",
+        "free_to_play": "Completamente gratuito y accesible desde cualquier navegador",
+        "active_community": "Comunidad activa de jugadores uruguayos"
+      },
+      "testimonial": "Cartas Contra Uruguay nació como un proyecto personal para traer este divertido juego a Uruguay. Es una demostración de mis capacidades en desarrollo full-stack, desde el backend con gestión de salas en tiempo real hasta una interfaz intuitiva y divertida. Un proyecto que combina tecnología y entretenimiento.",
+      "client_name": "Agustín",
+      "client_role": "Fundador de Impulso Digital - Desarrollador",
+      "links": [
+        {
+          "url": "https://cartascontrauruguay.com/",
+          "type": "website",
+          "label": "Jugar Ahora"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "Melo Envía",
+      "category": "servicios",
+      "image": "https://impulsodigitaluy.com/assets/meloenvia1.png",
+      "description": "Página web con aplicación completa para registrar y hacer seguimiento de paquetes. Sistema integral que permite a las agencias registrar paquetes, a los repartidores actualizar estados en tiempo real, y envía notificaciones automáticas por WhatsApp a los receptores en cada actualización.",
+      "services": ["Desarrollo Web Full-Stack", "Sistema de Gestión", "Panel de Agencia", "Panel de Repartidores", "Notificaciones WhatsApp", "Tracking en Tiempo Real", "Base de Datos", "API REST"],
+      "gallery": [
+        "https://impulsodigitaluy.com/assets/meloenvia1.png",
+        "https://impulsodigitaluy.com/assets/meloenvia2.png",
+        "https://impulsodigitaluy.com/assets/meloenvia3.png"
+      ],
+      "results": {
+        "automation": "Sistema completamente automatizado de seguimiento",
+        "notifications": "Notificaciones automáticas por WhatsApp a receptores",
+        "multi_panel": "Paneles separados para agencia y repartidores",
+        "real_time": "Actualizaciones en tiempo real del estado de paquetes",
+        "efficiency": "Optimización total del proceso de entregas"
+      },
+      "testimonial": "El sistema de Melo Envía revolucionó nuestra forma de trabajar. Ahora todo está digitalizado, los clientes reciben notificaciones automáticas y podemos hacer seguimiento de cada paquete en tiempo real. Una solución completa y profesional.",
+      "client_name": "Melo Envía",
+      "client_role": "Empresa de Logística",
+      "links": [
+        {
+          "url": "https://melo-envia.netlify.app/",
+          "type": "website",
+          "label": "Ver Sistema"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Paola Peinados",
+      "category": "belleza",
+      "image": "https://impulsodigitaluy.com/assets/c23.jpeg",
+      "description": "Página web responsive con sistema de reservas online y panel de administración completo. Recientemente actualizada con nuevas funcionalidades y diseño mejorado. Incluye diseño de logo e ilustración para aplicaciones físicas en el local.",
+      "services": ["Desarrollo Web", "Sistema de Reservas", "Panel de Administración", "Branding", "Diseño Gráfico", "Ilustración"],
+      "gallery": [
+        "https://impulsodigitaluy.com/assets/paolapeinados/paola1.png",
+        "https://impulsodigitaluy.com/assets/paolapeinados/paola2.png",
+        "https://impulsodigitaluy.com/assets/paolapeinados/paola3.png",
+        "https://impulsodigitaluy.com/assets/paolapeinados/paola4.png",
+        "https://impulsodigitaluy.com/assets/paolapeinados/paola5.png",
+        "https://impulsodigitaluy.com/assets/paola1.jpeg",
+        "https://impulsodigitaluy.com/assets/c23.jpeg"
+      ],
+      "results": {
+        "online_bookings": "Sistema de reservas 100% funcional",
+        "admin_efficiency": "Gestión administrativa simplificada",
+        "brand_identity": "Identidad visual completa y aplicada",
+        "local_impact": "Presencia física renovada con diseños",
+        "recent_updates": "Nuevas funcionalidades y mejoras de diseño implementadas"
+      },
+      "testimonial": "Impulso Digital transformó completamente mi negocio. Ahora mis clientes pueden reservar online fácilmente y yo puedo gestionar todo desde el panel de administración. Las recientes actualizaciones han mejorado aún más la experiencia. El logo y la ilustración del ventanal le dieron una imagen súper profesional a mi salón.",
+      "client_name": "Paola",
+      "client_role": "Propietaria",
+      "links": [
+        {
+          "url": "https://paolapeinados.netlify.app/",
+          "type": "website",
+          "label": "Ver Página Web"
+        },
+        {
+          "url": "https://www.instagram.com/paolasantanapeinados/",
+          "type": "instagram",
+          "label": "Ver Instagram"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "M&A Barbershop",
+      "category": "belleza",
+      "image": "https://impulsodigitaluy.com/assets/mya1.png",
+      "description": "Página web simple y elegante para una barbería de cortes profesionales. Diseñada para mostrar el portafolio de trabajos, ubicación del local en Google Maps, información de contacto y enlaces a redes sociales. Una presencia online clara y directa que facilita a los clientes encontrar y contactar el local.",
+      "services": ["Desarrollo Web", "Diseño Responsive", "Integración Google Maps", "Enlaces a Redes Sociales", "Galería de Trabajos"],
+      "gallery": [
+        "https://impulsodigitaluy.com/assets/mya1.png",
+        "https://impulsodigitaluy.com/assets/mya2.png",
+        "https://impulsodigitaluy.com/assets/mya3.png"
+      ],
+      "results": {
+        "portfolio_showcase": "Galería de trabajos profesionales bien presentados",
+        "location_integration": "Ubicación del local integrada con Google Maps",
+        "social_media": "Enlaces directos a redes sociales",
+        "simple_effective": "Diseño simple pero efectivo y profesional",
+        "mobile_friendly": "Totalmente responsive y optimizado para mobile"
+      },
+      "testimonial": "Impulso Digital nos creó una página web perfecta para mostrar nuestro trabajo. Es simple, elegante y funcional. Ahora nuestros clientes nos encuentran fácilmente en Google Maps y pueden ver nuestro portafolio de cortes. Exactamente lo que necesitábamos.",
+      "client_name": "María",
+      "client_role": "Propietaria - M&A Barbershop",
+      "links": [
+        {
+          "url": "https://myabarbershop.netlify.app/",
+          "type": "website",
+          "label": "Ver Página Web"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Impulso Digital",
+      "category": "servicios",
+      "image": "https://impulsodigitaluy.com/assets/logo.png",
+      "description": "Nuestra propia página web es el mejor ejemplo de lo que podemos hacer por tu negocio. Diseño moderno, responsive, animaciones profesionales y experiencia de usuario optimizada. Esta página que estás viendo ahora mismo demuestra nuestras capacidades en desarrollo web completo.",
+      "services": ["Desarrollo Web", "Diseño UX/UI", "Responsive Design", "Animaciones CSS", "JavaScript Avanzado", "SEO", "Hosting", "Dominio"],
+      "gallery": [
+        "https://impulsodigitaluy.com/assets/logo.png",
+        "https://impulsodigitaluy.com/assets/impulso1.png",
+        "https://impulsodigitaluy.com/assets/impulso2.png",
+        "https://impulsodigitaluy.com/assets/impulso3.png",
+        "https://impulsodigitaluy.com/assets/impulso4.png"
+      ],
+      "results": {
+        "responsive_design": "Diseño 100% responsive en todos los dispositivos",
+        "modern_animations": "Animaciones fluidas y profesionales",
+        "optimized_performance": "Carga rápida y navegación intuitiva",
+        "professional_branding": "Identidad visual sólida y coherente"
+      },
+      "testimonial": "Impulso Digital es nuestra marca personal, donde demostramos día a día la calidad y profesionalismo que ofrecemos. Esta página web es nuestro portfolio en vivo, mostrando tecnologías modernas, diseño responsive y una experiencia de usuario excepcional.",
+      "client_name": "Agustín",
+      "client_role": "Fundador y Desarrollador",
+      "links": [
+        {
+          "url": "https://impulsodigitaluy.com",
+          "type": "website",
+          "label": "Ver Página Web"
+        },
+        {
+          "url": "https://www.instagram.com/tuimpulsodigital.uy",
+          "type": "instagram",
+          "label": "Ver Instagram"
+        },
+        {
+          "url": "https://github.com/AgusURU/impulso-digital-website",
+          "type": "github",
+          "label": "Ver Código"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    { "id": "all", "name": "Todos", "color": "#122235" },
+    { "id": "belleza", "name": "Belleza", "color": "#e91e63" },
+    { "id": "restaurante", "name": "Restaurantes", "color": "#dc3545" },
+    { "id": "retail", "name": "Retail", "color": "#fd7e14" },
+    { "id": "ecommerce", "name": "E-commerce", "color": "#20c997" },
+    { "id": "artesanias", "name": "Artesanias", "color": "#6f42c1" },
+    { "id": "servicios", "name": "Servicios", "color": "#17a2b8" },
+    { "id": "alimentacion", "name": "Alimentación", "color": "#ffc107" },
+    { "id": "entretenimiento", "name": "Entretenimiento", "color": "#9c27b0" },
+    { "id": "cursos", "name": "Cursos", "color": "#ff6b9d" }
+  ],
+  "stats": {
+    "total_projects": 9,
+    "satisfied_clients": 100,
+    "years_experience": 2,
+    "team_members": 1
+  },
+  "empty_message": "Aquí todavía no hay nada :c, pero tu negocio podría ser el primero"
+}
