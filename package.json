@@ -30,7 +30,7 @@
   "homepage": "https://agusroddevuy.netlify.app",
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "https://github.com/AgusURU/agusroddevuy.git"
   },
   "browserslist": {
     "production": [
